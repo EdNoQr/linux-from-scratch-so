@@ -7,3 +7,4 @@ Construcción de una distribución GNU/Linux desde código fuente en VirtualBox 
 - [Fase 1: Paquetes y Entorno](bitacora/fase-1-paquetes-y-entorno.md)
 - [Fase 2: Cross-Toolchain](bitacora/fase-2-cross-toolchain.md)
 - [Fase 3: Herramientas Temporales](bitacora/fase-3-herramientas-temporales.md)
+- [Fase 4: Entorno Chroot](bitacora/fase-4-entorno-chroot.md)
