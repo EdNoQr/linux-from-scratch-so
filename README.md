@@ -9,3 +9,4 @@ Construcción de una distribución GNU/Linux desde código fuente en VirtualBox 
 - [Fase 3: Herramientas Temporales](bitacora/fase-3-herramientas-temporales.md)
 - [Fase 4: Entorno Chroot](bitacora/fase-4-entorno-chroot.md)
 - [Fase 5: Software Básico del Sistema](bitacora/fase-5-software-basico.md)
+- [Fase 6: Configuración del Sistema](bitacora/fase-6-configuracion-sistema.md)
